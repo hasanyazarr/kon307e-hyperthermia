@@ -1,0 +1,17 @@
+# Papers and course documents, not ours to publish
+/refs/
+/*.pdf
+
+# Old drafts
+/doc/
+/figures/
+
+# MATLAB, Simulink, macOS and Office temporary files
+slprj/
+*.slxc
+*.slx.autosave
+*.slx.r*
+*.asv
+*.m~
+.DS_Store
+~$*
